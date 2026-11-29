@@ -1,0 +1,185 @@
+2026-11-29 13:17:20,188 | INFO | Sistema de gestion inicializado.
+2026-11-29 13:17:20,190 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,190 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,191 | INFO | Cliente agregado: Carlos Perez.
+2026-11-29 13:17:20,191 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,191 | INFO | Finalizo la operacion 1: Registro de cliente valido.
+2026-11-29 13:17:20,191 | INFO | Entidad creada: Ana Ruiz (1002).
+2026-11-29 13:17:20,192 | ERROR | ErrorValidacion: El correo electronico no es valido.
+2026-11-29 13:17:20,192 | ERROR | Operacion 2: El correo electronico no es valido.
+2026-11-29 13:17:20,192 | INFO | Finalizo la operacion 2: Registro de cliente con correo invalido.
+2026-11-29 13:17:20,193 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,193 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,193 | ERROR | Error al registrar cliente: Ya existe un cliente con esa identificacion.
+2026-11-29 13:17:20,193 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,194 | ERROR | Operacion 3: No fue posible registrar el cliente: Ya existe un cliente con esa identificacion.
+2026-11-29 13:17:20,194 | INFO | Finalizo la operacion 3: Registro de cliente duplicado.
+2026-11-29 13:17:20,194 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,195 | INFO | Servicio agregado: Sala de reuniones.
+2026-11-29 13:17:20,195 | INFO | Finalizo la operacion 4: Creacion de sala de reuniones.
+2026-11-29 13:17:20,195 | INFO | Entidad creada: Computador portatil (S02).
+2026-11-29 13:17:20,195 | INFO | Servicio agregado: Computador portatil.
+2026-11-29 13:17:20,196 | INFO | Finalizo la operacion 5: Creacion de alquiler de equipo.
+2026-11-29 13:17:20,197 | INFO | Entidad creada: Asesoria de software (S03).
+2026-11-29 13:17:20,197 | INFO | Servicio agregado: Asesoria de software.
+2026-11-29 13:17:20,197 | INFO | Finalizo la operacion 6: Creacion de asesoria.
+2026-11-29 13:17:20,198 | INFO | Entidad creada: Sala incorrecta (S04).
+2026-11-29 13:17:20,199 | ERROR | ErrorValidacion: La tarifa debe ser mayor que cero.
+2026-11-29 13:17:20,199 | ERROR | Operacion 7: La tarifa debe ser mayor que cero.
+2026-11-29 13:17:20,199 | INFO | Finalizo la operacion 7: Intento de crear servicio con tarifa incorrecta.
+2026-11-29 13:17:20,230 | INFO | Reserva creada: R01.
+2026-11-29 13:17:20,232 | INFO | Reserva agregada: R01.
+2026-11-29 13:17:20,237 | INFO | Finalizo la operacion 8: Registro de una reserva valida.
+2026-11-29 13:17:20,239 | INFO | Reserva confirmada: R01.
+2026-11-29 13:17:20,240 | INFO | Finalizo la operacion 9: Confirmacion de reserva.
+2026-11-29 13:17:20,240 | INFO | Calculo exitoso. Total: 119000.0
+2026-11-29 13:17:20,241 | INFO | Reserva procesada: R01.
+2026-11-29 13:17:20,241 | INFO | Finalizo intento de procesamiento: R01.
+2026-11-29 13:17:20,241 | INFO | Finalizo la operacion 10: Procesamiento de reserva con IVA 19%.
+2026-11-29 13:17:20,243 | INFO | Reserva creada: R02.
+2026-11-29 13:17:20,243 | INFO | Reserva agregada: R02.
+2026-11-29 13:17:20,243 | INFO | Reserva cancelada: R02.
+2026-11-29 13:17:20,243 | INFO | Finalizo la operacion 11: Creacion y cancelacion de otra reserva.
+2026-11-29 13:17:20,244 | ERROR | ErrorEstadoReserva: La reserva debe estar confirmada para procesarse.
+2026-11-29 13:17:20,244 | ERROR | Operacion 12: La reserva debe estar confirmada para procesarse.
+2026-11-29 13:17:20,244 | INFO | Finalizo la operacion 12: Intento de procesar una reserva cancelada.
+2026-11-29 13:17:20,245 | INFO | Servicio Asesoria de software ahora esta no disponible.
+2026-11-29 13:17:20,245 | ERROR | ErrorServicioNoDisponible: El servicio 'Asesoria de software' no esta disponible.
+2026-11-29 13:17:20,245 | INFO | Servicio Asesoria de software ahora esta disponible.
+2026-11-29 13:17:20,251 | ERROR | Operacion 13: El servicio 'Asesoria de software' no esta disponible.
+2026-11-29 13:17:20,252 | INFO | Finalizo la operacion 13: Reserva de un servicio no disponible.
+2026-11-29 13:17:20,253 | ERROR | ErrorFecha: La fecha de la reserva no puede estar en el pasado.
+2026-11-29 13:17:20,254 | ERROR | Operacion 14: La fecha de la reserva no puede estar en el pasado.
+2026-11-29 13:17:20,254 | INFO | Finalizo la operacion 14: Reserva con fecha en el pasado.
+2026-11-29 13:17:20,255 | ERROR | ErrorParametroFaltante: Falta el parametro obligatorio: capacidad.
+2026-11-29 13:17:20,255 | ERROR | Operacion 15: Falta el parametro obligatorio: capacidad.
+2026-11-29 13:17:20,255 | INFO | Finalizo la operacion 15: Reserva con parametro faltante (sin capacidad).
+2026-11-29 13:17:20,256 | INFO | Reserva creada: R06.
+2026-11-29 13:17:20,256 | ERROR | ErrorConflictoReserva: El servicio 'Sala de reuniones' ya esta reservado el 14/12/2026.
+2026-11-29 13:17:20,259 | ERROR | Operacion 16: El servicio 'Sala de reuniones' ya esta reservado el 14/12/2026.
+2026-11-29 13:17:20,259 | INFO | Finalizo la operacion 16: Reserva de sala ya ocupada en la misma fecha.
+2026-11-29 13:17:20,260 | ERROR | Error al registrar cliente: Solo se pueden registrar objetos Cliente.
+2026-11-29 13:17:20,261 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,261 | ERROR | Se produjo un error al intentar registrar un cliente.
+2026-11-29 13:17:20,261 | ERROR | Operacion 17: Error controlado durante el registro del cliente.
+2026-11-29 13:17:20,261 | INFO | Finalizo la operacion 17: Validacion de error y excepcion encadenada.
+2026-11-29 13:17:20,267 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,268 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,269 | INFO | Entidad creada: Ana Ruiz (1002).
+2026-11-29 13:17:20,269 | ERROR | ErrorValidacion: El correo electronico no es valido.
+2026-11-29 13:17:20,270 | INFO | Entidad creada: Ana Ruiz (1003).
+2026-11-29 13:17:20,270 | ERROR | ErrorValidacion: El telefono debe tener entre 7 y 15 digitos.
+2026-11-29 13:17:20,271 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,271 | INFO | Entidad creada: Computador portatil (S02).
+2026-11-29 13:17:20,271 | INFO | Entidad creada: Asesoria de software (S03).
+2026-11-29 13:17:20,271 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,272 | INFO | Calculo exitoso. Total: 100000.0
+2026-11-29 13:17:20,272 | INFO | Entidad creada: Computador portatil (S02).
+2026-11-29 13:17:20,272 | INFO | Calculo exitoso. Total: 60000.0
+2026-11-29 13:17:20,272 | INFO | Entidad creada: Asesoria de software (S03).
+2026-11-29 13:17:20,272 | INFO | Calculo exitoso. Total: 160000.0
+2026-11-29 13:17:20,276 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,277 | ERROR | ErrorValidacion: La duracion debe ser mayor que cero.
+2026-11-29 13:17:20,278 | INFO | Entidad creada: Computador portatil (S02).
+2026-11-29 13:17:20,278 | ERROR | ErrorValidacion: La cantidad debe ser mayor que cero.
+2026-11-29 13:17:20,279 | INFO | Entidad creada: Asesoria de software (S03).
+2026-11-29 13:17:20,279 | ERROR | ErrorValidacion: La modalidad debe ser virtual o presencial.
+2026-11-29 13:17:20,285 | INFO | Entidad creada: Sala (S10).
+2026-11-29 13:17:20,285 | ERROR | ErrorValidacion: La tarifa debe ser mayor que cero.
+2026-11-29 13:17:20,287 | ERROR | ErrorCalculo: El impuesto debe estar entre 0 y 1.
+2026-11-29 13:17:20,288 | INFO | Solicitud de calculo basico.
+2026-11-29 13:17:20,288 | INFO | Calculo exitoso. Total: 100000
+2026-11-29 13:17:20,289 | INFO | Solicitud de calculo con impuesto.
+2026-11-29 13:17:20,289 | INFO | Calculo exitoso. Total: 119000.0
+2026-11-29 13:17:20,290 | INFO | Solicitud de calculo con descuento.
+2026-11-29 13:17:20,290 | INFO | Calculo exitoso. Total: 90000.0
+2026-11-29 13:17:20,291 | INFO | Calculo exitoso. Total: 107100.0
+2026-11-29 13:17:20,292 | INFO | Calculo exitoso. Total: 105000.0
+2026-11-29 13:17:20,294 | INFO | Solicitud de calculo completo.
+2026-11-29 13:17:20,295 | INFO | Calculo exitoso. Total: 224910.0
+2026-11-29 13:17:20,296 | ERROR | ErrorCalculo: El descuento debe estar entre 0 y 1.
+2026-11-29 13:17:20,300 | ERROR | ErrorCalculo: El subtotal no puede ser negativo.
+2026-11-29 13:17:20,301 | ERROR | ErrorCalculo: El subtotal debe ser numerico.
+2026-11-29 13:17:20,301 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,302 | ERROR | ErrorValidacion: La capacidad debe ser mayor que cero.
+2026-11-29 13:17:20,302 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,302 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,302 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,303 | INFO | Reserva creada: R01.
+2026-11-29 13:17:20,303 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,303 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,304 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,304 | INFO | Reserva creada: R02.
+2026-11-29 13:17:20,304 | INFO | Reserva confirmada: R02.
+2026-11-29 13:17:20,305 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,305 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,305 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,305 | INFO | Reserva creada: R03.
+2026-11-29 13:17:20,305 | INFO | Reserva cancelada: R03.
+2026-11-29 13:17:20,306 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,307 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,307 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,307 | INFO | Reserva creada: R04.
+2026-11-29 13:17:20,307 | INFO | Reserva confirmada: R04.
+2026-11-29 13:17:20,308 | INFO | Calculo exitoso. Total: 119000.0
+2026-11-29 13:17:20,309 | INFO | Reserva procesada: R04.
+2026-11-29 13:17:20,309 | INFO | Finalizo intento de procesamiento: R04.
+2026-11-29 13:17:20,310 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,311 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,311 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,311 | INFO | Reserva creada: R05.
+2026-11-29 13:17:20,311 | ERROR | ErrorEstadoReserva: La reserva debe estar confirmada para procesarse.
+2026-11-29 13:17:20,318 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,318 | ERROR | ErrorParametroFaltante: Falta el parametro obligatorio: capacidad.
+2026-11-29 13:17:20,319 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,319 | INFO | Servicio Sala de reuniones ahora esta no disponible.
+2026-11-29 13:17:20,319 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,319 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,320 | ERROR | ErrorServicioNoDisponible: El servicio 'Sala de reuniones' no esta disponible.
+2026-11-29 13:17:20,321 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,321 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,321 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,321 | ERROR | ErrorFecha: La fecha de la reserva no puede estar en el pasado.
+2026-11-29 13:17:20,322 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,322 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,322 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,323 | ERROR | Fecha incorrecta: time data '2026-12-01' does not match format '%d/%m/%Y'
+2026-11-29 13:17:20,323 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,324 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,324 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,325 | INFO | Reserva creada: R09.
+2026-11-29 13:17:20,325 | INFO | Reserva confirmada: R09.
+2026-11-29 13:17:20,325 | INFO | Calculo exitoso. Total: 100000.0
+2026-11-29 13:17:20,325 | INFO | Reserva procesada: R09.
+2026-11-29 13:17:20,325 | INFO | Finalizo intento de procesamiento: R09.
+2026-11-29 13:17:20,325 | ERROR | ErrorEstadoReserva: No se puede cancelar esta reserva.
+2026-11-29 13:17:20,327 | INFO | Sistema de gestion inicializado.
+2026-11-29 13:17:20,328 | INFO | Entidad creada: Sala de reuniones (S01).
+2026-11-29 13:17:20,328 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,328 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,328 | INFO | Reserva creada: R10.
+2026-11-29 13:17:20,328 | INFO | Reserva agregada: R10.
+2026-11-29 13:17:20,328 | INFO | Reserva creada: R11.
+2026-11-29 13:17:20,329 | ERROR | ErrorConflictoReserva: El servicio 'Sala de reuniones' ya esta reservado el 11/12/2026.
+2026-11-29 13:17:20,334 | INFO | Sistema de gestion inicializado.
+2026-11-29 13:17:20,335 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,335 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,335 | INFO | Cliente agregado: Carlos Perez.
+2026-11-29 13:17:20,335 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,336 | INFO | Entidad creada: Carlos Perez (1001).
+2026-11-29 13:17:20,336 | INFO | Cliente registrado: Carlos Perez.
+2026-11-29 13:17:20,336 | ERROR | Error al registrar cliente: Ya existe un cliente con esa identificacion.
+2026-11-29 13:17:20,336 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,337 | INFO | Sistema de gestion inicializado.
+2026-11-29 13:17:20,338 | ERROR | Error al registrar cliente: Solo se pueden registrar objetos Cliente.
+2026-11-29 13:17:20,338 | INFO | Finalizo el intento de registro de cliente.
+2026-11-29 13:17:20,338 | ERROR | Se produjo un error al intentar registrar un cliente.
+2026-11-29 13:17:20,341 | INFO | Calculo exitoso. Total: 100000
+2026-11-29 13:17:20,342 | INFO | Calculo exitoso. Total: 119000.0
+2026-11-29 13:17:20,343 | ERROR | ErrorCalculo: Se recibieron demasiados parametros de ajuste.
+2026-11-29 13:17:20,344 | ERROR | ErrorParametroFaltante: Falta el parametro obligatorio: La capacidad.
+2026-11-29 13:17:20,344 | ERROR | Valor no entero en La capacidad: 'abc'
+2026-11-29 13:17:20,345 | INFO | Entidad creada: Asesoria de software (S03).
+2026-11-29 13:17:20,345 | INFO | Calculo exitoso. Total: 95000.0
+2026-11-29 13:17:20,346 | INFO | Sistema de gestion inicializado.
+2026-11-29 13:17:20,348 | ERROR | ErrorNoEncontrado: No se encontro la reserva solicitada.
